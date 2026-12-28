@@ -2,6 +2,8 @@
 
 机械革命无界 15X（WUJIE15XA，Ryzen 7 8745HS / Radeon 780M）在 macOS Tahoe 26.7.3 上的 OpenCore EFI，实机验证可用。基于 [QiRanChenk 同型号仓库](https://github.com/QiRanChenk/MECHREVO-WUJIE15XA-8745HS-Hackintosh) + [nullarc](https://github.com/luuumi-dev/nullarc) 0.4.0-alpha 显卡驱动，本仓库做整理与版本管理。
 
+完整步骤见 [docs/TUTORIAL.md](docs/TUTORIAL.md)。
+
 ## 状态
 
 | 部件 | 状态 |
